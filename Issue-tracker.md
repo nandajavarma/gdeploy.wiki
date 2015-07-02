@@ -1,0 +1,1 @@
+[Initial targets](https://github.com/nandajavarma/gluster-deploy/issues/1)
