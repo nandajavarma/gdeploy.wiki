@@ -1,1 +1,1 @@
-[Initial targets](https://github.com/nandajavarma/gluster-deploy/issues/1)
+[Initial design plan](https://github.com/nandajavarma/gluster-deploy/issues/1)
