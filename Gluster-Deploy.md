@@ -10,9 +10,9 @@ A tool to deploy GlusterFS - from setting up backend to creating volumes and mou
    3. Logical Volumes
    4. tune-adm
 2. Setting up Gluster Volume
-   2.1 Peer management
-   2.2 Volume management
-   2.3 Mounting the client
+   1 Peer management
+   2 Volume management
+   3 Mounting the client
 3. GlusterFS protocol specific setups
-   3.1 NFS Ganesha setup?
-   3.2 CIFS setup
+   1 NFS Ganesha setup?
+   2 CIFS setup
