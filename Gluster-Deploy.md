@@ -1,8 +1,8 @@
-#Motivation
+###Motivation
 
 A tool to deploy GlusterFS - from setting up backend to creating volumes and mounting it. This tool also configures the volume with any needed settings like tuning to a particular profile or setting some volume options etc.
 
-#Contents:
+###Contents:
 
 1. Setting up backends:
    1. Physical Volumes
