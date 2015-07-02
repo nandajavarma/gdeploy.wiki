@@ -5,10 +5,10 @@ A tool to deploy GlusterFS - from setting up backend to creating volumes and mou
 #Contents:
 
 1. Setting up backends:
-   1.1 Physical Volumes
-   1.2 Volume Groups.
-   1.3 Logical Volumes
-   1.4 tune-adm
+   1. Physical Volumes
+   2. Volume Groups.
+   3. Logical Volumes
+   4. tune-adm
 2. Setting up Gluster Volume
    2.1 Peer management
    2.2 Volume management
